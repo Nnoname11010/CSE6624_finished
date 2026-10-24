@@ -1,0 +1,30 @@
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    padding: 1rem;
+}
+.card {
+    background: #fff;
+    border: 1px solid #000;
+    padding: 1rem;
+    text-align: center;
+}
+.card:hover {
+    background: #f9e1f4;
+}
+@media (max-width: 600px) {
+    .cards {
+    grid-template-columns: 1fr;
+    }
+}
+header, footer {
+    padding: 1rem 1.25rem;
+    background: #deb0d6;
+    text-align: center;
+    color: #2e1f03;
+    margin: 15px 0;
+}
+nav a {
+    margin: 20px;
+}
