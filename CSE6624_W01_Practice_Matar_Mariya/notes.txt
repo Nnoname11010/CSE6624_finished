@@ -1,0 +1,1 @@
+HTTP is a hypertext transfer protocol, which allows us to transfer data over the internet.

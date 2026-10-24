@@ -1,0 +1,39 @@
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    padding: 2rem;
+}
+@media (min-width: 900px) {
+    .features { 
+        grid-template-columns: repeat(2, 1fr); 
+    }
+}
+@media (min-width: 600px) {
+    .features { 
+        grid-template-columns: 1fr; 
+    }
+    .hero { 
+        padding: 1rem; 
+    }
+}
+header, footer { 
+    background: #dcb0d6;
+    color: #2e1f03;  
+    padding: 1rem; 
+    text-align: center; 
+}
+.hero { 
+    background: #f4f4f4; 
+    padding: 2rem; 
+    text-align: center; 
+}
+.card { 
+    background: #eee; 
+    padding: 1.5rem; 
+    border-radius: 5px; 
+    text-align: center; 
+}
+.card:hover {
+    background: #ebc8db;
+}

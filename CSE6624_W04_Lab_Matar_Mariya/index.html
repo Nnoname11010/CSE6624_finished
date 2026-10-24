@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Week 04 Lab — Mariya</title>
+</head>
+<h1>Workshop registration system</h1>
+<h2>Available tracks and schedules</h2>
+<body>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Track Name</th>
+                <th>Target Year</th>
+                <th>Schedule</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>HTML</td>
+                <td>1st year</td>
+                <td>Tuesdays</td>
+            </tr>
+            <tr>
+                <td>Advanced CSS</td>
+                <td>2nd year</td>
+                <td>Wednesdays & Fridays</td>
+            </tr>
+            <tr>
+                <td>JavaScript basics</td>
+                <td>1st & 2nd year</td>
+                <td>Thursdays</td>
+            </tr>
+        </tbody>
+    </table>
+    <h2>Registration form</h2>
+    <form>
+    <fieldset>
+        <legend>Year of study</legend>
+        <label><input type="radio" name="year" value="1" required /> 1</label>
+        <label><input type="radio" name="year" value="2" /> 2</label>
+        <label><input type="radio" name="year" value="3" /> 3</label>
+    </fieldset>
+    <p>
+        <label for="track">Track</label>
+        <select id="track" name="track">
+        <option value="html">HTML</option>
+        <option value="css">CSS</option>
+        <option value="js">JavaScript</option>
+        </select>
+    </p>
+    <p>
+        <label><input type="checkbox" name="agree" required> I agree to the club rules</label>
+    </p>
+    <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
