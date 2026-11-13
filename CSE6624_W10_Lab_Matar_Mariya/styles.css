@@ -1,0 +1,18 @@
+header {
+    background: #bd64b2;
+    text-align: center;
+    padding: 10px;
+    color: #ffffff;
+}
+.box {
+    border: 1px solid black;
+    margin: 10px;
+    padding: 10px;
+}
+.box h1 {
+    background: #deb0d6;
+    padding: 5px;
+}
+input:hover {
+    background-color: #f5def1;
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+    <h1>Week 10 Lab</h1>
+</header>
+<main>    
+    <div class="box">
+        <h1>Tip Calculator</h1>
+        <label>Bill <input id="bill" type="number" min="0" step="0.01" value="1000" /></label>
+        <label>Tip % <input id="tip" type="number" min="0" value="10" /></label>
+        <button id="btn" type="button">Calculate</button>
+        <pre id="out">Output…</pre>
+    </div>
+    <div class="box">
+        <h1>Grade Average</h1>
+        <div class="row">
+            <input id="g1" type="number" placeholder="G1">
+            <input id="g2" type="number" placeholder="G2">
+            <input id="g3" type="number" placeholder="G3">
+        </div>
+        <button id="avg-btn">Average</button>
+        <pre id="avg-out"></pre>
+    </div>
+</main>
+<script src="main.js"></script>
+</body>
+</html>
