@@ -1,0 +1,8 @@
+
+li { 
+    border: 1px solid #ccc; 
+    border-radius: 8px; 
+    padding: 1rem; 
+    margin-bottom: 1rem;  
+    align-items: center; 
+}
