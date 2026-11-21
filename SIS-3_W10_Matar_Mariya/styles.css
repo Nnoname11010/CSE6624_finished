@@ -1,0 +1,52 @@
+body {  
+    color: #2e1f03; 
+    max-width: 520px; 
+    margin: 40px auto;
+}
+.card { 
+    background: #f5def1; 
+    padding: 20px; 
+    border-radius: 8px; 
+}
+button { 
+    display: block; 
+    width: 100%; 
+    padding: 10px; 
+    margin: 6px 0; 
+    font-size: 15px; 
+    cursor: pointer; 
+    border-radius: 5px; 
+    border: 1px solid #f2f1e7; 
+}
+.correct { 
+    background: #d4edda; 
+    border-color: #28a745;
+}
+.wrong { 
+    background: #f8d7da; 
+    border-color: #dc3545; 
+}
+.badge { 
+    display: inline-block; 
+    padding: 3px 8px; 
+    margin: 4px 4px 0 0; 
+    background: #5c4a29; 
+    color: #fff; 
+    border-radius: 4px; 
+    font-size: 12px; 
+}
+#next-btn, #reset-btn { 
+    background: #2e1f03; 
+    color: #fff; 
+    border: none; 
+    font-weight: bold; 
+}
+.hidden { 
+    display: none; 
+}
+footer { 
+    margin-top: 16px; 
+    font-size: 13px; 
+    text-align: center; 
+    color: #2e1f03; 
+}
